@@ -37,6 +37,7 @@ export const loaders: Record<string, () => Promise<MotionDef<any>>> = {
   'pointcloud-orbit': () => import('../motions/3d/pointcloud-orbit').then((x) => x.pointcloudOrbit as MotionDef<any>),
   'popup-spread': () => import('../motions/3d/popup-spread').then((x) => x.popupSpread as MotionDef<any>),
   'product-turntable-3d': () => import('../motions/3d/product-turntable-3d').then((x) => x.productTurntable3d as MotionDef<any>),
+  'section-build-3d': () => import('../motions/3d/section-build-3d').then((x) => x.sectionBuild3d as MotionDef<any>),
   'shockwave-flip-field': () => import('../motions/3d/shockwave-flip-field').then((x) => x.shockwaveFlipField as MotionDef<any>),
   'stack-plates-3d': () => import('../motions/3d/stack-plates-3d').then((x) => x.stackPlates3d as MotionDef<any>),
   'studio-plinth-stage': () => import('../motions/3d/studio-plinth-stage').then((x) => x.studioPlinthStage as MotionDef<any>),
